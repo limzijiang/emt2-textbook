@@ -144,6 +144,7 @@ function sideNav(active){
     h += `<a class="ch${active===c.n?' on':''}" href="#ch/${c.n}"><span class="n">${c.label?'附':c.n}</span><span>${esc(c.title)}</span></a>`;
   }
   if (B.front) h += '<h4>其他</h4><a class="ch'+(active==='front'?' on':'')+'" href="#front"><span class="n">·</span><span>封面、編撰委員與目錄</span></a>';
+  h += '<h4>姊妹站</h4><a class="ch" href="https://limzijiang.github.io/nfa-safer-handbook/"><span class="n">🦺</span><span>救護安全手冊 SAFER</span></a><a class="ch" href="https://limzijiang.github.io/nfa-tecc-handbook/"><span class="n">🩹</span><span>戰術緊急傷患救護訓練手冊 TECC</span></a>';
   $('#side').innerHTML = h;
 }
 function blockHTML(b){
